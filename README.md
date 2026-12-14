@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/huddaansh/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/huddaansh/LeetCode/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/huddaansh/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/huddaansh/LeetCode/tree/master/0078-subsets) |
 | [0162-find-peak-element](https://github.com/huddaansh/LeetCode/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/huddaansh/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/huddaansh/LeetCode/tree/master/0704-binary-search) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/huddaansh/LeetCode/tree/master/0078-subsets) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/huddaansh/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
 |  |
@@ -182,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0402-remove-k-digits](https://github.com/huddaansh/LeetCode/tree/master/0402-remove-k-digits) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/huddaansh/LeetCode/tree/master/1673-find-the-most-competitive-subsequence) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/huddaansh/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
